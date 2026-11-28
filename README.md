@@ -4,7 +4,6 @@ Optionale Arbeitsabläufe für [GhostWriter](https://github.com/ploeffler/GhostW
 
 | Skill | Aufgabe |
 | --- | --- |
-| [Buchteaser](skills/buchteaser/SKILL.md) | Einen Teaser planen, aus Einzelclips schneiden und im Buchrepo archivieren |
 | [GhostWriter](skills/ghostwriter/SKILL.md) | Wiedereinstieg: verweist auf `START.md` im Repository (kein eigener Ablauf) |
 | [Buchgedächtnis](skills/ghostwriter-buchgedaechtnis/SKILL.md) | Fakten und Kontinuität im Buch abgleichen |
 | [Lektorat](skills/ghostwriter-lektorat/SKILL.md) | Buchtexte prüfen und redaktionell überarbeiten |
@@ -14,7 +13,7 @@ Optionale Arbeitsabläufe für [GhostWriter](https://github.com/ploeffler/GhostW
 | [Figurenbild](skills/ghostwriter-figurenbild/SKILL.md) | Figurenbilder gestalten: Bildstil, Prompt aus dem Profil, Varianten mit Prompt ablegen |
 | [Kurz und klar](skills/ghostwriter-kurz-und-klar/SKILL.md) | Antwortstil im Chat: Ergebnis zuerst, wenige Punkte, eine Frage als Auswahl (Einstellung, geplant für GhostWriter 1.6) |
 
-Der Buchteaser ist der Pilot zu [GhostWriter #532](https://github.com/ploeffler/GhostWriter/issues/532). Er funktioniert mit vorhandenen Clips und einem verfügbaren Videoeditor. Für die Nutzung die `SKILL.md` im Agenten laden oder als Arbeitsanweisung referenzieren. Der Buchteaser bleibt optional und wird nicht automatisch in Buchrepositorys installiert.
+Der frühere Skill `buchteaser` (Pilot zu [GhostWriter #532](https://github.com/ploeffler/GhostWriter/issues/532)) ist im Plugin **Film** aufgegangen: [ghostwriter-plugins, `plugins/film`](https://github.com/ploeffler/ghostwriter-plugins/tree/main/plugins/film) (Befehl „Buchteaser“, Kürzel BT; [Issue #3](https://github.com/ploeffler/ghostwriter-plugins/issues/3)). Das Plugin bringt Anleitung, Skripte (Budget, Wiederaufnahme, Schnittplan, Ruckel-Prüfung) und Vorlagen mit und wird im Buch unter `plugins.film` eingeschaltet.
 
 Die allgemeinen Skills werden hier gepflegt. GhostWriter liefert die sechs allgemeinen Skills (Buchgedächtnis, Lektorat, Gegenlesen, Material, Anekdoten, Figurenbild) als Kopien eines geprüften Quellcommits aus. `ghostwriter-skills.yml` im Hauptrepository hält Commit und SHA-256-Prüfsummen fest; `scripts/sync_skills.py` übernimmt eine bewusst gewählte Version aus einem lokalen Klon. Reguläre GhostWriter-Updates verteilen diese Kopien, ohne zur Laufzeit dieses Repository abrufen zu müssen. Änderungen hier allein aktualisieren vorhandene Bücher nicht.
 
