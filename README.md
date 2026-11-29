@@ -19,6 +19,16 @@ Die allgemeinen Skills werden hier gepflegt. GhostWriter liefert die sechs allge
 
 Projektregeln, persönliche Skills und ausführbare Werkzeuge werden im jeweiligen Buch- oder Programmrepo gelesen. Die Links zur Programmdokumentation führen ins GhostWriter-Hauptrepo.
 
+## Version
+
+Dieses Repository trägt dieselbe Versionsnummer wie GhostWriter. Sie steht in der Datei [`VERSION`](VERSION) (erster Stand: `1.8.0-dev.1`, [GhostWriter #837](https://github.com/ploeffler/GhostWriter/issues/837)).
+
+- **Form:** `X.Y.Z` für eine veröffentlichte Fassung, dazwischen `X.Y.Z-dev.N` für den Stand auf dem Weg zur nächsten Fassung (z. B. `1.8.0-dev.3`).
+- **Zähler:** Wer etwas unter `skills/` ändert, erhöht `N` im selben Pull Request, damit zwei verschiedene Stände nie dieselbe Nummer tragen. Beim Veröffentlichen von GhostWriter steht hier `X.Y.Z` ohne `-dev`.
+- **Tags:** Die Namen folgen dem Hauptrepository: `v1.8` für `1.8.0`, `v1.8.1` für Patch-Fassungen. Den Tag setzt beim Release der Eigentümer von Hand, nicht automatisch. Release-Kandidaten (`v1.8-rc.N`) werden nur im Hauptrepository getaggt; dieses Repository darf dabei noch `-dev.N` tragen.
+- **Bindung:** Gebunden bleibt der Commit in `ghostwriter-skills.yml` des Hauptrepositories; die Version dient der Anzeige und der Prüfung (Kernintegration folgt, [GhostWriter #837](https://github.com/ploeffler/GhostWriter/issues/837)).
+- **Plugins** ([ghostwriter-plugins](https://github.com/ploeffler/ghostwriter-plugins)) behalten ihre eigenen Versionen.
+
 [English](README.en.md)
 
 ---
