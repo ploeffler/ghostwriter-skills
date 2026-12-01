@@ -12,6 +12,7 @@ Optional workflows for [GhostWriter](https://github.com/ploeffler/GhostWriter).
 | [Anecdotes](skills/ghostwriter-anekdoten/SKILL.md) | Capture personal experiences and build them into sections anonymised |
 | [Character image](skills/ghostwriter-figurenbild/SKILL.md) | Design character images: image style, prompt from the profile, variants stored with their prompt |
 | [Short and clear](skills/ghostwriter-kurz-und-klar/SKILL.md) | Chat answer style: result first, few points, one question as a choice (setting, planned for GhostWriter 1.6) |
+| [YouTube upload](skills/youtube-upload/SKILL.md) | Upload videos such as book teasers for free via the YouTube Data API |
 
 The former `buchteaser` skill (pilot for [GhostWriter #532](https://github.com/ploeffler/GhostWriter/issues/532)) has been merged into the **Film** plugin: [ghostwriter-plugins, `plugins/film`](https://github.com/ploeffler/ghostwriter-plugins/tree/main/plugins/film) (command "Book teaser", short BT; [issue #3](https://github.com/ploeffler/ghostwriter-plugins/issues/3)). The plugin brings instructions, scripts (budget, resumption, cut plan, jitter check) and templates, and is enabled in a book under `plugins.film`.
 

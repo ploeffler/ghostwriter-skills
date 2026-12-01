@@ -12,6 +12,7 @@ Optionale Arbeitsabläufe für [GhostWriter](https://github.com/ploeffler/GhostW
 | [Anekdoten](skills/ghostwriter-anekdoten/SKILL.md) | Eigene Erlebnisse festhalten und anonymisiert in Abschnitte einbauen |
 | [Figurenbild](skills/ghostwriter-figurenbild/SKILL.md) | Figurenbilder gestalten: Bildstil, Prompt aus dem Profil, Varianten mit Prompt ablegen |
 | [Kurz und klar](skills/ghostwriter-kurz-und-klar/SKILL.md) | Antwortstil im Chat: Ergebnis zuerst, wenige Punkte, eine Frage als Auswahl (Einstellung, geplant für GhostWriter 1.6) |
+| [YouTube-Upload](skills/youtube-upload/SKILL.md) | Videos wie Buchteaser kostenlos über die YouTube Data API hochladen |
 
 Der frühere Skill `buchteaser` (Pilot zu [GhostWriter #532](https://github.com/ploeffler/GhostWriter/issues/532)) ist im Plugin **Film** aufgegangen: [ghostwriter-plugins, `plugins/film`](https://github.com/ploeffler/ghostwriter-plugins/tree/main/plugins/film) (Befehl „Buchteaser“, Kürzel BT; [Issue #3](https://github.com/ploeffler/ghostwriter-plugins/issues/3)). Das Plugin bringt Anleitung, Skripte (Budget, Wiederaufnahme, Schnittplan, Ruckel-Prüfung) und Vorlagen mit und wird im Buch unter `plugins.film` eingeschaltet.
 
