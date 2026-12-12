@@ -11,6 +11,7 @@ Optional workflows for [GhostWriter](https://github.com/ploeffler/GhostWriter).
 | [Material](skills/ghostwriter-material/SKILL.md) | Add photos, documents and returns to the book, prepare and mark them |
 | [Anecdotes](skills/ghostwriter-anekdoten/SKILL.md) | Capture personal experiences and build them into sections anonymised |
 | [Character image](skills/ghostwriter-figurenbild/SKILL.md) | Design character images: image style, prompt from the profile, variants stored with their prompt |
+| [Voice note](skills/ghostwriter-sprachnotiz/SKILL.md) | Store a spoken note as a transcript and evaluate it for the book |
 | [Short and clear](skills/ghostwriter-kurz-und-klar/SKILL.md) | Chat answer style: result first, few points, one question as a choice (setting, planned for GhostWriter 1.6) |
 | [YouTube upload](skills/youtube-upload/SKILL.md) | Upload videos such as book teasers for free via the YouTube Data API |
 

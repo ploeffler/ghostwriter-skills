@@ -11,6 +11,7 @@ Optionale Arbeitsabläufe für [GhostWriter](https://github.com/ploeffler/GhostW
 | [Material](skills/ghostwriter-material/SKILL.md) | Fotos, Dokumente und Rückgaben zum Buch einbringen, aufbereiten und markieren |
 | [Anekdoten](skills/ghostwriter-anekdoten/SKILL.md) | Eigene Erlebnisse festhalten und anonymisiert in Abschnitte einbauen |
 | [Figurenbild](skills/ghostwriter-figurenbild/SKILL.md) | Figurenbilder gestalten: Bildstil, Prompt aus dem Profil, Varianten mit Prompt ablegen |
+| [Sprachnotiz](skills/ghostwriter-sprachnotiz/SKILL.md) | Gesprochene Notiz als Abschrift ablegen und für das Buch auswerten |
 | [Kurz und klar](skills/ghostwriter-kurz-und-klar/SKILL.md) | Antwortstil im Chat: Ergebnis zuerst, wenige Punkte, eine Frage als Auswahl (Einstellung, geplant für GhostWriter 1.6) |
 | [YouTube-Upload](skills/youtube-upload/SKILL.md) | Videos wie Buchteaser kostenlos über die YouTube Data API hochladen |
 
