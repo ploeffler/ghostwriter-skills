@@ -9,6 +9,7 @@ Optionale Arbeitsabläufe für [GhostWriter](https://github.com/ploeffler/GhostW
 | [Lektorat](skills/ghostwriter-lektorat/SKILL.md) | Buchtexte prüfen und redaktionell überarbeiten |
 | [Gegenlesen](skills/ghostwriter-gegenlesen/SKILL.md) | Bereiche zum Gegenlesen auschecken und die Rückgabe einchecken |
 | [Material](skills/ghostwriter-material/SKILL.md) | Fotos, Dokumente und Rückgaben zum Buch einbringen, aufbereiten und markieren |
+| [Leserfeedback](skills/ghostwriter-leserfeedback/SKILL.md) | Feedback aus dem gedruckten Buch aufnehmen, die Kennung prüfen und nach Bestätigung ein Issue im Buch-Repo anlegen |
 | [Anekdoten](skills/ghostwriter-anekdoten/SKILL.md) | Eigene Erlebnisse festhalten und anonymisiert in Abschnitte einbauen |
 | [Figurenbild](skills/ghostwriter-figurenbild/SKILL.md) | Figurenbilder gestalten: Bildstil, Prompt aus dem Profil, Varianten mit Prompt ablegen |
 | [Sprachnotiz](skills/ghostwriter-sprachnotiz/SKILL.md) | Gesprochene Notiz als Abschrift ablegen und für das Buch auswerten |
