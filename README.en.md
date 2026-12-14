@@ -9,6 +9,7 @@ Optional workflows for [GhostWriter](https://github.com/ploeffler/GhostWriter).
 | [Editorial review](skills/ghostwriter-lektorat/SKILL.md) | Review and edit book text |
 | [Proofreading hand-off](skills/ghostwriter-gegenlesen/SKILL.md) | Check out sections for proofreading and check the returns back in |
 | [Material](skills/ghostwriter-material/SKILL.md) | Add photos, documents and returns to the book, prepare and mark them |
+| [Reader feedback](skills/ghostwriter-leserfeedback/SKILL.md) | Capture feedback from the printed book, check the code and create an issue in the book repository after confirmation |
 | [Anecdotes](skills/ghostwriter-anekdoten/SKILL.md) | Capture personal experiences and build them into sections anonymised |
 | [Character image](skills/ghostwriter-figurenbild/SKILL.md) | Design character images: image style, prompt from the profile, variants stored with their prompt |
 | [Voice note](skills/ghostwriter-sprachnotiz/SKILL.md) | Store a spoken note as a transcript and evaluate it for the book |
